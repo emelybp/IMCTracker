@@ -190,7 +190,7 @@
 
             if (!data || data.length === 0) {
                 const row = document.createElement('tr');
-                row.innerHTML = '<td colspan="3">No hay mediciones registradas.</td>';
+                row.innerHTML = '<td colspan="3">No hay mediciones registradas aun.</td>';
                 tbody.appendChild(row);
                 return;
             }
