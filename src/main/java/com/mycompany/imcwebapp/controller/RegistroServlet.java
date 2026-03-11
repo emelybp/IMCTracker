@@ -112,7 +112,7 @@ public class RegistroServlet extends HttpServlet {
         boolean registrado = usuarioDAO.registrarUsuario(usuario);
 
         if (registrado) {
-            request.setAttribute("mensajeExito", "Usuario registrado correctamente. Ahora puedes iniciar sesión.");
+            request.setAttribute("mensajeExito", "Usuario registrado correctamente. Ahora puedes iniciar sesión. ");
             request.getRequestDispatcher("/views/login.jsp").forward(request, response);
         } else {
             errores.add("Ocurrió un error al registrar el usuario.");
