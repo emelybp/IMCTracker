@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NetBeans
+nbproject/private/
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+dist/
+build/
