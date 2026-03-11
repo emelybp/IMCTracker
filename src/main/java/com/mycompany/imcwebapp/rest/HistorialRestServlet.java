@@ -33,7 +33,7 @@ public class HistorialRestServlet extends HttpServlet {
         response.setContentType("application/json;charset=UTF-8");
         response.setCharacterEncoding("UTF-8");
 
-        String pathInfo = request.getPathInfo(); // por ejemplo: /1
+        String pathInfo = request.getPathInfo(); // por ejemplo: /2
 
         if (pathInfo == null || pathInfo.equals("/")) {
             response.setStatus(HttpServletResponse.SC_BAD_REQUEST);
