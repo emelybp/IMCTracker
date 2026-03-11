@@ -95,7 +95,7 @@ public class CalculoIMCServlet extends HttpServlet {
                 observacion = "Tu índice indica sobrepeso. Se recomienda cuidar alimentación y actividad física.";
                 break;
             default:
-                observacion = "Tu índice indica obesidad. Es recomendable buscar orientación médica.";
+                observacion = "Tu índice indica obesidad. Es recomendable buscar orientación médica inmediata.";
                 break;
         }
 
